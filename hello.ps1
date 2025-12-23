@@ -2,7 +2,7 @@
 # Hello App v1
 # =========================
 
-$CurrentVersion = 1
+$CurrentVersion = 2
 $VersionUrl = 'https://raw.githubusercontent.com/KTheLearner/ps-autoupdate-test/main/version.txt'
 
 function Invoke-AutoUpdate {
@@ -33,4 +33,4 @@ function Invoke-AutoUpdate {
 Invoke-AutoUpdate
 
 Add-Type -AssemblyName System.Windows.Forms
-[System.Windows.Forms.MessageBox]::Show("Hello", "Test App v1")
+[System.Windows.Forms.MessageBox]::Show("Hello World", "Test App v2")
