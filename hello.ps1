@@ -3,7 +3,7 @@
 # =========================
 
 $CurrentVersion = 1
-$VersionUrl = 'https://raw.githubusercontent.com/YOUR_USERNAME/ps-autoupdate-test/main/version.txt'
+$VersionUrl = 'https://raw.githubusercontent.com/KTheLearner/ps-autoupdate-test/main/version.txt'
 
 function Invoke-AutoUpdate {
     try {
