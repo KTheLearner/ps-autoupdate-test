@@ -1,0 +1,2 @@
+version=2
+scriptUrl=https://raw.githubusercontent.com/KTheLearner/ps-autoupdate-test/main/hello.ps1
